@@ -1,13 +1,13 @@
 package handler
 
 import (
-	"aura-telegram-bot/internal/cache"
-	"aura-telegram-bot/internal/cryptopay"
-	"aura-telegram-bot/internal/database"
-	"aura-telegram-bot/internal/payment"
-	"aura-telegram-bot/internal/sync"
-	"aura-telegram-bot/internal/translation"
-	"aura-telegram-bot/internal/yookasa"
+	"aura-telegram-bot-go/internal/cache"
+	"aura-telegram-bot-go/internal/cryptopay"
+	"aura-telegram-bot-go/internal/database"
+	"aura-telegram-bot-go/internal/payment"
+	"aura-telegram-bot-go/internal/sync"
+	"aura-telegram-bot-go/internal/translation"
+	"aura-telegram-bot-go/internal/yookasa"
 )
 
 type Handler struct {

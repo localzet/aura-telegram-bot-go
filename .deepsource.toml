@@ -7,7 +7,7 @@ name = "docker"
 name = "go"
 
   [analyzers.meta]
-  import_root = "github.com/localzet/aura-telegram-bot"
+  import_root = "github.com/localzet/aura-telegram-bot-go"
 
 [[transformers]]
 name = "gofmt"

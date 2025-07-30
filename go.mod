@@ -1,4 +1,4 @@
-module aura-telegram-bot
+module aura-telegram-bot-go
 
 go 1.24
 

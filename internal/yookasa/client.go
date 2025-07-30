@@ -1,7 +1,7 @@
 package yookasa
 
 import (
-	"aura-telegram-bot/internal/config"
+	"aura-telegram-bot-go/internal/config"
 	"bytes"
 	"context"
 	"encoding/base64"

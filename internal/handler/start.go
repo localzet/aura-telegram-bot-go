@@ -10,9 +10,9 @@ import (
 	"github.com/go-telegram/bot/models"
 	"log/slog"
 
-	"aura-telegram-bot/internal/config"
-	"aura-telegram-bot/internal/database"
-	"aura-telegram-bot/utils"
+	"aura-telegram-bot-go/internal/config"
+	"aura-telegram-bot-go/internal/database"
+	"aura-telegram-bot-go/utils"
 )
 
 func (h Handler) StartCommandHandler(ctx context.Context, b *bot.Bot, update *models.Update) {

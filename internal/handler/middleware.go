@@ -7,7 +7,7 @@ import (
 	"github.com/go-telegram/bot/models"
 	"log/slog"
 
-	"aura-telegram-bot/internal/database"
+	"aura-telegram-bot-go/internal/database"
 )
 
 func (h Handler) CreateCustomerIfNotExistMiddleware(next bot.HandlerFunc) bot.HandlerFunc {

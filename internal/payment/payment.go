@@ -1,14 +1,14 @@
 package payment
 
 import (
-	"aura-telegram-bot/internal/aura"
-	"aura-telegram-bot/internal/cache"
-	"aura-telegram-bot/internal/config"
-	"aura-telegram-bot/internal/cryptopay"
-	"aura-telegram-bot/internal/database"
-	"aura-telegram-bot/internal/translation"
-	"aura-telegram-bot/internal/yookasa"
-	"aura-telegram-bot/utils"
+	"aura-telegram-bot-go/internal/aura"
+	"aura-telegram-bot-go/internal/cache"
+	"aura-telegram-bot-go/internal/config"
+	"aura-telegram-bot-go/internal/cryptopay"
+	"aura-telegram-bot-go/internal/database"
+	"aura-telegram-bot-go/internal/translation"
+	"aura-telegram-bot-go/internal/yookasa"
+	"aura-telegram-bot-go/utils"
 	"context"
 	"fmt"
 	"github.com/go-telegram/bot"

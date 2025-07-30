@@ -1,8 +1,8 @@
 package sync
 
 import (
-	"aura-telegram-bot/internal/aura"
-	"aura-telegram-bot/internal/database"
+	"aura-telegram-bot-go/internal/aura"
+	"aura-telegram-bot-go/internal/database"
 	"context"
 	"log/slog"
 	"time"

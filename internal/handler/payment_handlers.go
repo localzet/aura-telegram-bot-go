@@ -12,8 +12,8 @@ import (
 	"github.com/go-telegram/bot"
 	"github.com/go-telegram/bot/models"
 
-	"aura-telegram-bot/internal/config"
-	"aura-telegram-bot/internal/database"
+	"aura-telegram-bot-go/internal/config"
+	"aura-telegram-bot-go/internal/database"
 )
 
 func (h Handler) BuyCallbackHandler(ctx context.Context, b *bot.Bot, update *models.Update) {

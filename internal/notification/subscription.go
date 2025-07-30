@@ -1,9 +1,9 @@
 package notification
 
 import (
-	"aura-telegram-bot/internal/database"
-	"aura-telegram-bot/internal/handler"
-	"aura-telegram-bot/internal/translation"
+	"aura-telegram-bot-go/internal/database"
+	"aura-telegram-bot-go/internal/handler"
+	"aura-telegram-bot-go/internal/translation"
 	"context"
 	"fmt"
 	"log/slog"

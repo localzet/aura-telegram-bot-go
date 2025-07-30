@@ -28,7 +28,7 @@ ARG COMMIT
 
 LABEL org.opencontainers.image.version="${VERSION}"
 LABEL org.opencontainers.image.revision="${COMMIT}"
-LABEL org.opencontainers.image.source="https://github.com/localzet/aura-telegram-bot"
+LABEL org.opencontainers.image.source="https://github.com/localzet/aura-telegram-bot-go"
 LABEL org.opencontainers.image.description="Aura Telegram Bot"
 LABEL org.opencontainers.image.licenses="AGPLv3"
 

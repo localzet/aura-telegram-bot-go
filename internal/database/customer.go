@@ -1,7 +1,7 @@
 package database
 
 import (
-	"aura-telegram-bot/utils"
+	"aura-telegram-bot-go/utils"
 	"context"
 	"errors"
 	"fmt"

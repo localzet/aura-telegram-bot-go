@@ -44,7 +44,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: ghcr.io/${{ github.repository_owner }}/aura-telegram-bot
+          images: ghcr.io/${{ github.repository_owner }}/aura-telegram-bot-go
           tags: |
             type=raw,value=latest,enable=${{ github.ref_type == 'tag' }}
             type=semver,pattern={{version}}
@@ -77,10 +77,10 @@ jobs:
           platforms: linux/amd64,linux/arm64
           push: true
           tags: |
-            localzet/aura-telegram-bot:latest
-            localzet/aura-telegram-bot:${{github.ref_name}}
-            ghcr.io/localzet/aura-telegram-bot:latest
-            ghcr.io/localzet/aura-telegram-bot:${{github.ref_name}}
+            localzet/aura-telegram-bot-go:latest
+            localzet/aura-telegram-bot-go:${{github.ref_name}}
+            ghcr.io/localzet/aura-telegram-bot-go:latest
+            ghcr.io/localzet/aura-telegram-bot-go:${{github.ref_name}}
           cache-from: type=gha
           cache-to: type=gha,mode=max
           build-args: |

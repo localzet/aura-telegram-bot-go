@@ -108,7 +108,7 @@ The bot supports selective inbound assignment to users:
 1. Clone the repository
 
 ```bash
-git clone https://github.com/localzet/aura-telegram-bot && cd aura-telegram-shop
+git clone https://github.com/localzet/aura-telegram-bot-go && cd aura-telegram-shop
 ```
 
 2. Create a `.env` file in the root directory with all the environment variables listed above

@@ -1,20 +1,20 @@
 services:
-  aura-telegram-bot:
+  aura-telegram-bot-go:
     build:
       context: .
-    container_name: aura-telegram-bot
+    container_name: aura-telegram-bot-go
     restart: always
     env_file:
       - .env
 #    volumes:
 #      - ./translations:/translations
 #    depends_on:
-#      aura-telegram-bot-db:
+#      aura-telegram-bot-go-db:
 #        condition: service_healthy
 
-#  aura-telegram-bot-db:
+#  aura-telegram-bot-go-db:
 #    image: postgres:17
-#    container_name: 'aura-telegram-bot-db'
+#    container_name: 'aura-telegram-bot-go-db'
 #    restart: always
 #    environment:
 #      - POSTGRES_USER=${POSTGRES_USER}
@@ -24,7 +24,7 @@ services:
 #    ports:
 #      - '5432:5432'
 #    volumes:
-#      - aura-telegram-bot-db-data:/var/lib/postgresql/data
+#      - aura-telegram-bot-go-db-data:/var/lib/postgresql/data
 #    healthcheck:
 #      test: [ 'CMD-SHELL', 'pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}' ]
 #      interval: 3s
@@ -32,7 +32,7 @@ services:
 #      retries: 3
 
 volumes:
-  aura-telegram-bot-db-data:
+  aura-telegram-bot-go-db-data:
     driver: local
     external: false
-    name: aura-telegram-bot-db-data
+    name: aura-telegram-bot-go-db-data
